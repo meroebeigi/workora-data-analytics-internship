@@ -10,7 +10,8 @@ Completed using Workora's supplied fictional hospital-stay dataset (1,220 rows, 
 |---|---|
 | Clean dataset | [patients_clean.csv](task-01/data/patients_clean.csv) |
 | Reproducible Python script | [clean_data.py](task-01/clean_data.py) |
-| Cleaning log | [cleaning_log.md](task-01/reports/cleaning_log.md) |
+| Cleaning log (PDF) | [cleaning_log.pdf](task-01/reports/cleaning_log.pdf) |
+| Cleaning log (Markdown) | [cleaning_log.md](task-01/reports/cleaning_log.md) |
 | Initial and final audit | [audit.json](task-01/reports/audit.json) |
 | Complete action counts | [cleaning_actions.csv](task-01/reports/cleaning_actions.csv) |
 | Duplicate record audit | [removed_rows.csv](task-01/reports/removed_rows.csv) |
@@ -24,6 +25,8 @@ Requires Python 3.10+ only; no external libraries for cleaning.
 ```bash
 python task-01/clean_data.py
 ```
+
+Optional: regenerate the PDF using `pip install reportlab` followed by `python task-01/report_log.py`.
 
 The source is read as text; the script never edits it. The generated clean data and reports are overwritten deterministically. Assertions enforce the expected row count, unique IDs, range checks, date logic and blood-pressure ordering.
 

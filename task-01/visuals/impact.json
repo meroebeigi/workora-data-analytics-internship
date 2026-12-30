@@ -1,0 +1,68 @@
+[
+  {
+    "field": "Age",
+    "cohort": "All retained stays",
+    "n": 1200,
+    "raw_mean": 57.22,
+    "clean_mean": 56.35,
+    "raw_outside": 4,
+    "clean_outside": 0,
+    "raw_blank": 0,
+    "clean_blank": 0
+  },
+  {
+    "field": "HeartRate",
+    "cohort": "All retained stays",
+    "n": 1200,
+    "raw_mean": 81.57,
+    "clean_mean": 81.16,
+    "raw_outside": 3,
+    "clean_outside": 0,
+    "raw_blank": 10,
+    "clean_blank": 13
+  },
+  {
+    "field": "WeightKg",
+    "cohort": "All retained stays",
+    "n": 1200,
+    "raw_mean": 68.52,
+    "clean_mean": 68.08,
+    "raw_outside": 2,
+    "clean_outside": 0,
+    "raw_blank": 12,
+    "clean_blank": 14
+  },
+  {
+    "field": "HeightCm",
+    "cohort": "All retained stays",
+    "n": 1200,
+    "raw_mean": 160.02,
+    "clean_mean": 161.33,
+    "raw_outside": 10,
+    "clean_outside": 0,
+    "raw_blank": 8,
+    "clean_blank": 8
+  },
+  {
+    "field": "HbA1c",
+    "cohort": "Diabetes only",
+    "n": 203,
+    "raw_mean": 9.1,
+    "clean_mean": 8.47,
+    "raw_outside": 2,
+    "clean_outside": 0,
+    "raw_blank": 17,
+    "clean_blank": 17
+  },
+  {
+    "field": "LengthOfStayDays",
+    "cohort": "All retained stays",
+    "n": 1200,
+    "raw_mean": 8.11,
+    "clean_mean": 7.85,
+    "raw_outside": 3,
+    "clean_outside": 0,
+    "raw_blank": 0,
+    "clean_blank": 0
+  }
+]

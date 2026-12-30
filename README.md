@@ -6,6 +6,10 @@ Portfolio of reproducible internship assignments by **Meroe Asgharbeigi**.
 
 Completed using Workora's supplied fictional hospital-stay dataset (1,220 rows, 23 source columns). The workflow retains one record per patient ID, corrects only deterministically recoverable fields, and flags unavailable or implausible values instead of inventing clinical data.
 
+### Required submission — simple report
+
+Use the original cleaning log and required deliverables for the Workora assessment. They have not been modified by the optional portfolio extension.
+
 | Deliverable | Link |
 |---|---|
 | Clean dataset | [patients_clean.csv](task-01/data/patients_clean.csv) |
@@ -37,3 +41,25 @@ The source is read as text; the script never edits it. The generated clean data 
 * Hospital stay range: 1–28 days; mean 7.85 days.
 
 Source: [Workora Task 1 kit](https://workora.in/kits/healthcare-pharmacy-data-analytics/workora-healthcare-pharmacy-data-analytics-task-1.zip). All patient records are fictional practice data. The numerical ranges and medicine amounts are simplified exercise rules, not clinical or prescribing guidance.
+
+
+### Optional creative portfolio — separate from the required submission
+
+![Workora Task 1 visual overview](task-01/visuals/portfolio_overview.svg)
+
+| Creative deliverable | Link |
+|---|---|
+| Three-page visual portfolio report | [creative_portfolio_report.pdf](task-01/visuals/creative_portfolio_report.pdf) |
+| Standalone interactive dashboard | [docs/index.html](docs/index.html) (download and open in a browser) |
+| Matched-cohort quality impact | [impact.json](task-01/visuals/impact.json) |
+| Exploratory summary | [summary.json](task-01/visuals/summary.json) |
+
+The creative report compares **the same retained records** before and after cleaning, including 24 range-rule events across six fields reduced to zero by documented rules. It explores diagnosis mix, stay distribution, monthly admissions, site-level outcomes and readmission rates with known denominators. These are descriptive patterns from fictional data, not evidence of clinical effectiveness or causal relationships.
+
+Regenerate optional artifacts after the cleaning pipeline:
+
+```bash
+python task-01/build_visuals.py
+pip install reportlab
+python task-01/build_creative_report.py
+```

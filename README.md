@@ -63,3 +63,12 @@ python task-01/build_visuals.py
 pip install reportlab
 python task-01/build_creative_report.py
 ```
+
+### Native Power BI report — separate portfolio extension
+
+| Deliverable | Link |
+|---|---|
+| Power BI report (.pbix) | [Workora_Healthcare_Analytics.pbix](task-01/power-bi/Workora_Healthcare_Analytics.pbix) |
+| Report documentation | [Power BI README](task-01/power-bi/README.md) |
+
+Built in Power BI Service with three interactive report pages: Patient overview, Data quality, and Hospital activity. Includes the imported fictional-data model, transformation steps, before/after audit metrics and a teal-and-amber visual theme. Download the PBIX and open it in Power BI Desktop. This is separate from the required Workora submission and creative report.

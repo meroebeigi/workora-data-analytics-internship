@@ -1,0 +1,56 @@
+metric,value,n,percentage
+Sex,Male,621,51.75
+Sex,Female,573,47.75
+Sex,(Missing),6,0.5
+HospitalSite,Pune,578,48.17
+HospitalSite,Nagpur,387,32.25
+HospitalSite,Nashik,235,19.58
+Diagnosis,Type 2 Diabetes,203,16.92
+Diagnosis,Hypertension,174,14.5
+Diagnosis,Stroke,159,13.25
+Diagnosis,Pneumonia,149,12.42
+Diagnosis,COPD,144,12.0
+Diagnosis,Heart Failure,143,11.92
+Diagnosis,Asthma,125,10.42
+Diagnosis,Chronic Kidney Disease,103,8.58
+ICD10,E11,203,16.92
+ICD10,I10,174,14.5
+ICD10,I63,159,13.25
+ICD10,J18,149,12.42
+ICD10,J44,144,12.0
+ICD10,I50,143,11.92
+ICD10,J45,125,10.42
+ICD10,N18,103,8.58
+PrimaryMedication,Tiotropium,144,12.0
+PrimaryMedication,Furosemide,126,10.5
+PrimaryMedication,Amlodipine,88,7.33
+PrimaryMedication,Telmisartan,86,7.17
+PrimaryMedication,Amoxicillin-clavulanate,82,6.83
+PrimaryMedication,Insulin glargine,79,6.58
+PrimaryMedication,Bisoprolol,74,6.17
+PrimaryMedication,Budesonide,74,6.17
+PrimaryMedication,Ceftriaxone,67,5.58
+PrimaryMedication,Metformin,67,5.58
+PrimaryMedication,Aspirin,60,5.0
+PrimaryMedication,Glimepiride,57,4.75
+PrimaryMedication,Clopidogrel,55,4.58
+PrimaryMedication,Salbutamol,51,4.25
+PrimaryMedication,Sevelamer,46,3.83
+PrimaryMedication,Atorvastatin,44,3.67
+DoseUnit,mg,836,69.67
+DoseUnit,mcg,266,22.17
+DoseUnit,units,79,6.58
+DoseUnit,(Missing),19,1.58
+TreatmentOutcome,Improved,807,67.25
+TreatmentOutcome,Stable,296,24.67
+TreatmentOutcome,Worsened,97,8.08
+DischargeDisposition,Home,796,66.33
+DischargeDisposition,Home care,166,13.83
+DischargeDisposition,Rehabilitation,136,11.33
+DischargeDisposition,Transferred,66,5.5
+DischargeDisposition,Died,36,3.0
+FollowUpBooked,Yes,895,74.58
+FollowUpBooked,No,305,25.42
+Readmitted30Days,No,1056,88.0
+Readmitted30Days,Yes,142,11.83
+Readmitted30Days,(Missing),2,0.17

@@ -1,0 +1,21 @@
+source_csv_line,PatientID,reason,differences
+229,WKP-10224,Exact copy,
+325,WKP-10318,Exact copy,
+374,WKP-10366,Exact copy,
+493,WKP-10315,Exact copy,
+677,WKP-10662,Exact copy,
+693,WKP-10487,Exact copy,
+716,WKP-10700,Exact copy,
+766,WKP-10750,Exact copy,
+772,WKP-10756,Exact copy,
+1031,WKP-11012,Exact copy,
+1039,WKP-11020,Exact copy,
+1054,WKP-10988,Exact copy,
+1114,WKP-10916,Exact copy,
+1178,WKP-11157,Exact copy,
+636,WKP-10040,"Conflicting ID, first kept","{""HeartRate"": {""kept"": ""77"", ""discarded"": ""83""}}"
+764,WKP-10748,"Conflicting ID, first kept","{""BloodPressure"": {""kept"": ""120/78"", ""discarded"": ""126/78""}}"
+824,WKP-10080,"Conflicting ID, first kept","{""HeartRate"": {""kept"": ""78"", ""discarded"": ""84""}}"
+833,WKP-10255,"Conflicting ID, first kept","{""BloodPressure"": {""kept"": ""130/74"", ""discarded"": ""134/74""}}"
+937,WKP-10919,"Conflicting ID, first kept","{""HeartRate"": {""kept"": ""60"", ""discarded"": ""65""}}"
+969,WKP-10125,"Conflicting ID, first kept","{""BloodPressure"": {""kept"": ""125/84"", ""discarded"": ""119/84""}}"

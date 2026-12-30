@@ -1,0 +1,34 @@
+problem_or_action,raw_rows_affected,retained_rows_affected
+Admission and discharge dates swapped back,2,2
+Age recalculated from dates,12,12
+Blood pressure numbers swapped back,4,4
+"BloodPressure missing, left blank unless derivable",20,20
+BloodPressure split into numeric columns,1200,1180
+"ComorbidityCount missing, left blank unless derivable",11,11
+"Conflicting PatientID, first record kept",0,6
+"DateOfBirth after admission, blanked",1,1
+DateOfBirth converted to ISO,410,403
+"DateOfBirth missing, left blank unless derivable",7,7
+Diagnosis standardized from ICD10,24,24
+Diagnosis whitespace trimmed,1,1
+"Diastolic outside exercise range, blanked",1,1
+"Died with readmission Yes, blanked",2,2
+"Dosage missing, left blank unless derivable",15,15
+Dosage split into value and unit,1205,1185
+Dose grams converted to mg,54,53
+"Dose outside exercise range or unit mismatch, blanked",5,4
+FollowUpBooked label standardized or unknown blanked,7,7
+"HbA1c missing, left blank unless derivable",18,17
+HbA1c mmol/mol converted to percent,2,2
+"HeartRate missing, left blank unless derivable",10,10
+"HeartRate outside exercise range, blanked",3,3
+Height metres converted to cm,10,10
+"HeightCm missing, left blank unless derivable",8,8
+"Invalid DateOfBirth, blanked",2,2
+LengthOfStayDays recalculated from dates,8,8
+Sex label standardized,18,17
+"Sex unknown, blanked",6,6
+Sex whitespace trimmed,9,9
+"Systolic outside exercise range, blanked",2,2
+"WeightKg missing, left blank unless derivable",12,12
+"WeightKg outside exercise range, blanked",2,2

@@ -1,6 +1,16 @@
-# Workora internship | Healthcare & Pharmacy Data Analytics
+# Workora Data Analytics Internship
 
-Portfolio of reproducible internship assignments by **Meroe Asgharbeigi**.
+**Healthcare & Pharmacy Data Analytics | Meroe Asgharbeigi**
+
+This repository is my project portfolio for the Workora virtual Data Analytics internship, specializing in healthcare and pharmacy analytics. It documents practical assignments in data preparation, exploratory analysis, statistical reporting and business intelligence, with reproducible code and interactive dashboards.
+
+## Skills and tools
+
+- **Python and Jupyter:** data cleaning, validation, exploratory analysis, descriptive statistics and reproducible workflows.
+- **Tableau and Microsoft Power BI:** interactive clinical dashboards and visual storytelling.
+- **Data quality and reporting:** missing-value handling, duplicate auditing, clinical range checks, CSV datasets, and PDF reports.
+
+All healthcare records used in the completed projects are fictional practice data supplied by Workora. Each assignment separates the required submission from optional creative portfolio extensions.
 
 ## Assignments
 

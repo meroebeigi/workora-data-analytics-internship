@@ -72,3 +72,18 @@ python task-01/build_creative_report.py
 | Report documentation | [Power BI README](task-01/power-bi/README.md) |
 
 Built in Power BI Service with three interactive report pages: Patient overview, Data quality, and Hospital activity. Includes the imported fictional-data model, transformation steps, before/after audit metrics and a teal-and-amber visual theme. Download the PBIX and open it in Power BI Desktop. This is separate from the required Workora submission and creative report.
+
+
+## Task 2 — Healthcare Data Visualization
+
+The Task 2 reports use the 1,200 cleaned fictional hospital stays from Task 1. The required report follows the task kit, while the optional creative report explores additional descriptive questions.
+
+| Deliverable | Link |
+|---|---|
+| Task 2 documentation | [Task 2 folder](task-02/) |
+| Required visual clinical report | [visual_clinical_report.pdf](task-02/visual_clinical_report.pdf) |
+| Optional creative portfolio report | [creative_healthcare_report.pdf](task-02/creative_healthcare_report.pdf) |
+| Python notebook | [healthcare_visualization.ipynb](task-02/healthcare_visualization.ipynb) |
+| Reproducible analysis | [build_visualizations.py](task-02/build_visualizations.py) |
+
+The required charts compare age across eight diagnoses, treatment outcome percentages by recorded sex, and Pearson correlations among nine numeric clinical measures. See the Task 2 documentation for denominators, limitations, and supporting tables.

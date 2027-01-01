@@ -9,6 +9,13 @@
 - [Cleaned source data from Task 1](../task-01/data/patients_clean.csv).
 - Supporting tables: [outcome counts](outcome_counts.csv), [correlation matrix](correlation_matrix.csv), [pairwise sample sizes](correlation_pair_counts.csv), [diagnosis summary](diagnosis_summary.csv).
 
+## Interactive BI reports
+
+- **[Tableau Public — Workora Task 2](https://public.tableau.com/app/profile/meroe.asgharbeigi/viz/WorkoraTask2-HealthcareDataVisualization/WorkoraClinicalInsights)** — public interactive dashboard and three worksheet tabs, including diagnosis-specific age histograms, 100% stacked outcome bars, and a 9 × 9 labeled correlation heatmap with a fixed −1 to +1 color scale.
+- **[Power BI — Workora Task 2](https://app.powerbi.com/groups/1dab85b5-c696-42fa-968e-e7c235d246d0/reports/d8bc1eae-d38b-475a-8415-293126b9b08a/7240dbe5e00930032201?experience=power-bi)** — native three-page report in My Workspace. Microsoft sign-in and report access are required; use Tableau Public or the PDF for public submission.
+
+Both BI reports use aggregate chart data derived from the Task 1 cleaned fictional hospital stays. No patient-level identifiers are published in Tableau.
+
 ## Key findings
 - Heart failure patients averaged 66.0 years; asthma patients averaged 33.2 years (32.8-year difference).
 - Improvement: 69.1% (429/621) in male records and 65.4% (375/573) in female records, a 3.6 percentage-point gap based on unrounded figures.

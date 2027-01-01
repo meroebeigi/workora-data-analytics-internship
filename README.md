@@ -2,6 +2,13 @@
 
 Portfolio of reproducible internship assignments by **Meroe Asgharbeigi**.
 
+## Assignments
+
+| Task | Project | Deliverables |
+|---|---|---|
+| 1 | [Healthcare Data Cleaning & Understanding](task-01/) | Clean CSV, cleaning log, Python and optional Power BI |
+| 2 | [Healthcare Data Visualization](task-02/) | Clinical PDF, creative PDF, Tableau, Power BI and Python |
+
 ## Task 1 — Healthcare Data Cleaning & Understanding
 
 Completed using Workora's supplied fictional hospital-stay dataset (1,220 rows, 23 source columns). The workflow retains one record per patient ID, corrects only deterministically recoverable fields, and flags unavailable or implausible values instead of inventing clinical data.
@@ -76,14 +83,17 @@ Built in Power BI Service with three interactive report pages: Patient overview,
 
 ## Task 2 — Healthcare Data Visualization
 
-The Task 2 reports use the 1,200 cleaned fictional hospital stays from Task 1. The required report follows the task kit, while the optional creative report explores additional descriptive questions.
+Visual analysis of the 1,200 cleaned fictional hospital stays from Task 1. The required charts compare age across eight diagnoses, treatment outcome percentages by recorded sex, and Pearson correlations among nine numeric clinical measures.
 
 | Deliverable | Link |
 |---|---|
-| Task 2 documentation | [Task 2 folder](task-02/) |
-| Required visual clinical report | [visual_clinical_report.pdf](task-02/visual_clinical_report.pdf) |
-| Optional creative portfolio report | [creative_healthcare_report.pdf](task-02/creative_healthcare_report.pdf) |
-| Python notebook | [healthcare_visualization.ipynb](task-02/healthcare_visualization.ipynb) |
-| Reproducible analysis | [build_visualizations.py](task-02/build_visualizations.py) |
+| Task 2 project overview | [Task 2 folder](task-02/) |
+| Required clinical PDF | [Visual clinical report](task-02/reports/visual_clinical_report.pdf) |
+| Optional creative PDF | [Creative healthcare report](task-02/reports/creative_healthcare_report.pdf) |
+| Tableau Public dashboard | [Open interactive dashboard](https://public.tableau.com/app/profile/meroe.asgharbeigi/viz/WorkoraTask2-HealthcareDataVisualization/WorkoraClinicalInsights) |
+| Tableau native workbook | [Tableau folder](task-02/tableau/) |
+| Power BI native report | [Power BI folder](task-02/power-bi/) |
+| Python analysis and notebook | [Analysis folder](task-02/analysis/) |
+| Supporting statistical tables | [Data folder](task-02/data/) |
 
-The required charts compare age across eight diagnoses, treatment outcome percentages by recorded sex, and Pearson correlations among nine numeric clinical measures. See the Task 2 documentation for denominators, limitations, and supporting tables.
+See the [Task 2 README](task-02/README.md) for reproduction instructions, findings, denominators and limitations. The Power BI Service report requires sign-in; the public Tableau dashboard and PDF are appropriate for Workora submission.

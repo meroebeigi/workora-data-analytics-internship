@@ -11,8 +11,10 @@ from matplotlib.backends.backend_pdf import PdfPages
 from matplotlib.colors import TwoSlopeNorm
 from matplotlib.ticker import PercentFormatter
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT.parent / "task-01/data/patients_clean.csv"
+REPORTS = ROOT / "reports"
+TABLES = ROOT / "data"
 df = pd.read_csv(DATA)
 assert len(df) == 1200 and df.PatientID.is_unique
 assert df.Age.notna().all() and df.Diagnosis.nunique() == 8
@@ -194,15 +196,17 @@ def creative_two():
     return f
 
 def main():
+    REPORTS.mkdir(exist_ok=True)
+    TABLES.mkdir(exist_ok=True)
     for name,pages in [("visual_clinical_report.pdf",[cover,findings,age_page,outcome_page,heatmap_page,limitations]),
                        ("creative_healthcare_report.pdf",[creative_one,creative_two])]:
-        with PdfPages(ROOT/name,metadata={"Title":name,"Author":"Meroe Asgharbeigi"}) as pdf:
+        with PdfPages(REPORTS/name,metadata={"Title":name,"Author":"Meroe Asgharbeigi"}) as pdf:
             for fn in pages:
                 fig=fn();pdf.savefig(fig);plt.close(fig)
-    out.to_csv(ROOT/"outcome_counts.csv")
-    corr.to_csv(ROOT/"correlation_matrix.csv",float_format="%.6f")
-    counts.to_csv(ROOT/"correlation_pair_counts.csv")
-    diag.to_csv(ROOT/"diagnosis_summary.csv",float_format="%.6f")
+    out.to_csv(TABLES/"outcome_counts.csv")
+    corr.to_csv(TABLES/"correlation_matrix.csv",float_format="%.6f")
+    counts.to_csv(TABLES/"correlation_pair_counts.csv")
+    diag.to_csv(TABLES/"diagnosis_summary.csv",float_format="%.6f")
     print("Reports and supporting tables generated.")
 
 if __name__=="__main__":

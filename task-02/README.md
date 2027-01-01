@@ -14,6 +14,7 @@
 - **[Tableau Public — Workora Task 2](https://public.tableau.com/app/profile/meroe.asgharbeigi/viz/WorkoraTask2-HealthcareDataVisualization/WorkoraClinicalInsights)** — public interactive dashboard and three worksheet tabs, including diagnosis-specific age histograms, 100% stacked outcome bars, and a 9 × 9 labeled correlation heatmap with a fixed −1 to +1 color scale.
 - **[Power BI — Workora Task 2](https://app.powerbi.com/groups/1dab85b5-c696-42fa-968e-e7c235d246d0/reports/d8bc1eae-d38b-475a-8415-293126b9b08a/7240dbe5e00930032201?experience=power-bi)** — native three-page report in My Workspace. Microsoft sign-in and report access are required; use Tableau Public or the PDF for public submission.
 
+- **[Download native Tableau workbook (.twbx)](bi/Workora_Task_2_Healthcare_Data_Visualization.twbx)** — exported directly from Tableau Public; includes the three worksheets, dashboard, source CSV, and data extract for use in Tableau Desktop (Public Edition or Professional).
 - **[Download native Power BI report (.pbix)](bi/Workora_Task_2_Healthcare_Data_Visualization.pbix)** — exported directly from Power BI Service with embedded data; opens in Power BI Desktop.
 
 Both BI reports use aggregate chart data derived from the Task 1 cleaned fictional hospital stays. No patient-level identifiers are published in Tableau.
